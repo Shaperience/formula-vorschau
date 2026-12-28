@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+# Zugangsdaten und Kundendaten
+buchung/konfig.php
+buchung/daten/*
+!buchung/daten/.htaccess
